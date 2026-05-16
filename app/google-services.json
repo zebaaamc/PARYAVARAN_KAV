@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223663343272",
+    "project_id": "paryavarankavalu-f35ed",
+    "storage_bucket": "paryavarankavalu-f35ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223663343272:android:7055f189e0355e90b4e49d",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCOCt1cTglLwP-9oheILhkoXURuEITyPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
